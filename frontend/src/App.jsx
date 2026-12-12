@@ -26,7 +26,7 @@ export default function App() {
     } catch {
       setOnline(false);
       result = { plate: "DL 8C AX 7321", conf: 94 }; // demo result
-      msg = "Backend connect nahi hua, demo result dikha raha hu. Settings mein API URL check karo.";
+      msg = "Could not connect to the backend.Showing a demo result. Check the API URL in Settings";
     }
     const item = {
       id: Date.now(),
